@@ -1,0 +1,41 @@
+﻿body {
+
+    color: #ffffff;
+
+}
+
+h1 { color: #1a56db; }
+
+h2 { color: #374151; margin-top: 24px; }
+
+
+a { color: #1a56db; }
+
+a:visited { color: #7c3aed; }
+
+a:hover   { color: #dc2626; }
+
+
+.divider {
+
+  width: 80%; height: 2px;
+
+  background: #dc2626; border: none;
+
+  margin: 24px auto;
+
+}
+
+.photo {
+
+  width: 200px; height: auto;
+
+  border: 3px solid #2563eb;
+
+  border-radius: 10px;
+
+  margin: 0 20px 10px 0;
+
+  float: left;
+
+}
